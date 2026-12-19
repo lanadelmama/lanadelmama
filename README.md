@@ -10,7 +10,7 @@
 
 *₊˚⊹♡ making things on the internet ♡⊹˚₊*
 
-[![GitHub](https://img.shields.io/badge/github-pinkyussp-e8a7d1?style=flat-square&logo=github&logoColor=white)](https://github.com/pinkyussp)
+[![GitHub](https://img.shields.io/badge/github-pinkyussp-e8a7d1?style=flat-square&logo=github&logoColor=white)](https://github.com/lanadelmama)
 
 <br/>
 
