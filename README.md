@@ -1,27 +1,47 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F5C2E7&height=180&section=header&text=hey%2C%20i%27m%20aym!&fontSize=45&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F5C2E7&height=170&section=header&text=hey%2C%20i%27m%20aym!&fontSize=43&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=16&duration=3000&pause=1200&color=CF91B8&center=true&vCenter=true&width=450&lines=making+things+on+the+internet+%E2%99%A1;writing+code+and+chasing+ideas;little+projects%2C+big+dreams;somewhere+between+dreaming+%26+debugging" alt="typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=16&duration=3000&pause=1200&color=CF91B8&center=true&vCenter=true&width=450&lines=making+things+on+the+internet+%E2%99%A1;collecting+ideas+and+little+projects;learning+something+new+every+day;somewhere+between+dreaming+%26+debugging" />
+
+<br/><br/>
+
+*₊˚⊹♡ a little space for all the things i create ♡⊹˚₊*
 
 <br/>
 
-<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="145" alt="coding cat" />
-
-### ୨୧ 𓂃 a little corner of the internet
-
-*collecting ideas, creating things, and making a little magic along the way.*
+```text
+⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⣾⣿⣦⣀⣴⣿⣷
+⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠛⣻⣿⠛⣿⣟⠛
+⠀⠀⠀⠀⠀⠀⠀⠀ ⢠⣾⣿⡏ ⠀⢹⣿⣷⡄
+⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⡟ ⠀⠀⠀⢻⡀
+```
 
 [![GitHub](https://img.shields.io/badge/୨୧%20github-lanadelmama-F5C2E7?style=flat-square&logo=github&logoColor=white)](https://github.com/lanadelmama)
 
-✧ ─────────────── ⋆♡⋆ ─────────────── ✧
+♡ ─────────────── ⋆˚࿔ ୨୧ ࿔˚⋆ ─────────────── ♡
 
 </div>
 
-<img align="right" src="https://media.giphy.com/media/ICOgUNjpvO0PC/giphy.gif" width="115" alt="sleepy cat" />
+### ୨୧ about me
 
-### ♡ ୨୧ about me
+<div align="center">
+
+```text
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⣠⣤⡀⣾⣦⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⣀⡻⡿⢂⣛⡋⣺⣿⠂⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⣿⡿⣰⣿⣿⣿⣦⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⢺⣿⡿⠻⠟⠃⠀⠀⣠⡀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⣰⣶⡸⣿⡟⣰⣾⡆⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⣫⣶⣶⣦⡘⢛⣠⡀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⣿⣿⣿⠺⠿⠃⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠛⠋⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+```
+
+</div>
 
 ```yaml
 name: aym
@@ -31,44 +51,57 @@ interests:
   - desktop applications
   - game development
 
-currently: turning random ideas into reality
-status: probably fixing a typo somewhere
+currently: learning & building random things
+status: probably fixing something
 ```
 
-<br clear="right"/>
+♡ ─────────────── ⋆˚࿔ ୨୧ ࿔˚⋆ ─────────────── ♡
 
-✧ ─────────────── ⋆♡⋆ ─────────────── ✧
-
-### 𐙚 things in my toolbox
+### 𐙚 things i use
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js,react,vite,git,github,vscode,lua&theme=light" alt="technologies" />
+<img src="https://skillicons.dev/icons?i=python,html,css,js,react,vite,git,github,vscode,lua&theme=light" />
 
-*my little collection of digital tools ♡*
+*little tools for little ideas ♡*
 
 </div>
 
-### ⋆˚࿔ things i'm dreaming up
+### ⋆˚ projects & daydreams
 
-- ୨୧ tiny websites with a little personality
-- ୨୧ Python tools & Discord bots
-- ୨୧ experimenting with game development
-- ୨୧ random ideas that refuse to stay ideas
-
-### ♡ little github diary
+- ♡ cute little websites and interactive projects
+- ♡ Python tools and Discord bots
+- ♡ experimenting with game development
+- ♡ turning random ideas into actual projects
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=lanadelmama&show_icons=true&hide_border=true&title_color=e8a7d1&icon_color=e8a7d1&text_color=888888&bg_color=ffffff" height="150" alt="GitHub stats" />
+```text
+‍⡖⢶⣶⣤⣀⠀　 ⠀ 　         ⠀⣀⣤⣶⡶⢲
+⡇  ⠁⢿⣿⣿⣦⠀⠀⠀⠀⠀⠀⣴⣿⣿⠿⠁   ⢸
+⢿       ⡹⠛⠀⠀⠀⠀⠀⠀⠀⠀⠻⡟⢀⣀   ⣾
+⠈⣆⠞⠁ 　　　⠀⠀⠀⠀⠀⠀⠀
+```
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lanadelmama&layout=compact&hide_border=true&title_color=e8a7d1&text_color=888888&bg_color=ffffff" height="150" alt="top languages" />
-
-<img src="https://streak-stats.demolab.com?user=lanadelmama&hide_border=true&ring=e8a7d1&fire=f5c2e7&currStreakLabel=e8a7d1&sideLabels=888888&currStreakNum=888888&sideNums=888888&dates=aaaaaa&background=ffffff" width="90%" alt="GitHub streak" />
+*and a little bit of everything in between...*
 
 </div>
 
-✧ ─────────────── ⋆♡⋆ ─────────────── ✧
+♡ ─────────────── ⋆˚࿔ ୨୧ ࿔˚⋆ ─────────────── ♡
+
+### ♡ github diary
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=lanadelmama&show_icons=true&hide_border=true&title_color=e8a7d1&icon_color=e8a7d1&text_color=888888&bg_color=ffffff" height="150" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lanadelmama&layout=compact&hide_border=true&title_color=e8a7d1&text_color=888888&bg_color=ffffff" height="150" />
+
+<img src="https://streak-stats.demolab.com?user=lanadelmama&hide_border=true&ring=e8a7d1&fire=f5c2e7&currStreakLabel=e8a7d1&sideLabels=888888&currStreakNum=888888&sideNums=888888&dates=aaaaaa&background=ffffff" width="90%" />
+
+</div>
+
+---
 
 <div align="center">
 
@@ -76,6 +109,6 @@ status: probably fixing a typo somewhere
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=F5C2E7&height=110&section=footer" width="100%" />
 
-<sub>made with love, a little chaos & lots of ♡ — aym</sub>
+<sub>made with ♡ by aym</sub>
 
 </div>
